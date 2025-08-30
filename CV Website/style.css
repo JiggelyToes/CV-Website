@@ -1,0 +1,187 @@
+body {
+    background-color: #0FA4AF;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden; /* keeps horizontal scroll gone */
+}
+
+#Title {
+    color: white;
+}
+
+#header {
+    width: 100%;
+    height: 2cm;
+    background-color: #003135;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+#nav {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 200px;
+    font-size: 16px;
+    padding-left: 28%;
+}
+
+#nav li a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.1rem;
+}
+
+#nav li a:hover {
+    text-decoration: underline;
+}
+
+#intro {
+    width: 90%;
+    height: 18cm;
+    background-color: #024950;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+    padding-top: 60px;
+    margin: 20px auto;
+    margin-bottom: 100px;
+}
+
+#textdiv {
+    flex: 1;
+    padding-right: 20px;
+    margin-left: 220px;
+    font-size: 30px;
+}
+
+#imagediv {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    margin-right: 40px;
+    margin-top: 60px;
+}
+
+#pic1 {
+    max-width: 100%;
+    height: 95%;
+    border-radius: 10px;
+}
+
+#who {
+    margin-left: 500px;
+}
+
+
+#About {
+    margin-left: 500px;
+}
+
+#about-me {
+    display: flex;
+    gap: 40px;
+    width: 90%;
+    min-height: 18cm;
+    background-color: #024950;
+    color: white;
+    padding: 40px 20px;
+    margin: 20px auto;
+    border-radius: 10px;
+    align-items: flex-start;
+}
+
+#pic2 {
+    flex: 0 0 600px;
+}
+
+#pic2 img {
+    width: 100%;
+    height: 150%;
+    border-radius: 10px;
+}
+
+#textdiv2 {
+    flex: 1;
+    font-size: 1.8rem;
+}
+
+.bold-link{
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.bold-link:hover {
+    text-decoration: underline;
+}
+
+#myProjects {
+    text-align: center;
+    font-size: 3rem;
+    margin-bottom: 30px;
+}
+
+#projects {
+    width: 90%;
+    background-color: #024950;
+    color: white;
+    margin: 20px auto;
+    padding: 40px 20px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+#projectsContent {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+#projectsContent ul {
+    flex: 1;
+    list-style: disc;
+    padding-left: 40px;
+}
+
+#projects li {
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+#projects li strong {
+    display: block;
+    font-size: 2rem;
+    margin-bottom: 5px;
+}
+
+#projects li p {
+    margin-top: 0;
+    font-size: 1.6rem;
+    color: #e0e0e0;
+}
+
+#githubLink {
+    flex: 0 0 200px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+#githubLink a {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 1.8rem;
+}
+
+#githubLink a:hover {
+    text-decoration: underline;
+}
